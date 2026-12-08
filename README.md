@@ -95,7 +95,7 @@ $developer = [
 <div align="center">
   <!-- Ganti YOUR_SPOTIFY_UID dengan UID Spotify kamu dari https://spotify-github-profile.kittinanx.com/api/login -->
   <a href="https://open.spotify.com/">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_UID&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=38bdf8&bar_color_cover=false" alt="Spotify Now Playing" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315zahzh5ncm25wytlm5vjslhu44&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=38bdf8&bar_color_cover=false" alt="Spotify Now Playing" />
   </a>
 </div>
 
